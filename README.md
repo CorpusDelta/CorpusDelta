@@ -70,7 +70,7 @@ See the [Ollama model page](https://ollama.com/library/embeddinggemma).
    out that revision before copying the example configuration.
 
    ```bash
-   git clone https://github.com/Alperemrehas/CorpusDelta.git
+   git clone https://github.com/CorpusDelta/CorpusDelta.git
    cd CorpusDelta
    ```
 

@@ -6,7 +6,7 @@ labels: ''
 assignees: ''
 ---
 
-For security vulnerabilities, follow [SECURITY.md](https://github.com/Alperemrehas/CorpusDelta/blob/HEAD/SECURITY.md).
+For security vulnerabilities, follow [SECURITY.md](https://github.com/CorpusDelta/CorpusDelta/blob/HEAD/SECURITY.md).
 Do not include private documents, tokens, runtime excerpts, or deployment details.
 
 ## Problem
