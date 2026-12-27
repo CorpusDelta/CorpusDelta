@@ -20,7 +20,7 @@ Do not publish exploit details, credentials, document contents, or other sensiti
 information in issues, pull requests, or discussions.
 
 Prefer GitHub private vulnerability reporting if **Report a vulnerability** is
-available on the repository's [Security page](https://github.com/Alperemrehas/CorpusDelta/security).
+available on the repository's [Security page](https://github.com/CorpusDelta/CorpusDelta/security).
 Its availability has not been verified; this policy does not claim it is enabled.
 No dedicated security email has been designated.
 
